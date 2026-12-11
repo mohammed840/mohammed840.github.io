@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="510" viewBox="0 0 800 510" role="img" aria-labelledby="title desc">
+<title id="title">How a reply grows one token at a time</title>
+<desc id="desc">The first debit has posted and the second is pending. The model appends pending to The second entry is. A later continuation promising clearance tomorrow goes beyond the record.</desc>
+<style>
+text { font-family: "Computer Modern Serif", "Latin Modern Roman", "Times New Roman", serif; fill: #111; }
+.label { font-size: 19px; font-style: italic; }
+.phrase { font-size: 25px; }
+.note { font-size: 21px; }
+rect { fill: none; stroke: #111; stroke-width: 1.25; }
+</style>
+<text x="28" y="43" font-size="30" font-weight="normal">How a reply grows one token at a time</text>
+<rect x="28" y="68" width="744" height="77" rx="6"/>
+<text x="45" y="96" class="label">Verified record</text>
+<text x="45" y="126" class="note">First debit: posted</text><text x="360" y="126" class="note">Second debit: pending</text>
+<text x="28" y="195" class="label">Reply so far</text><text x="438" y="195" class="label">Next token (illustrative)</text>
+<rect x="28" y="208" width="345" height="52" rx="5"/>
+<text x="45" y="242" class="phrase">The second entry is</text>
+<text x="391" y="242" font-size="26">+</text>
+<rect x="438" y="208" width="144" height="52" rx="5"/><text x="453" y="242" class="phrase">pending</text>
+<path d="M48 266v24m-6-6 6 6 6-6" fill="none" stroke="#111" stroke-width="2"/>
+<text x="28" y="321" class="label">Input for the next prediction</text>
+<text x="28" y="355" class="phrase">The second entry is <tspan x="221" font-style="italic">pending</tspan></text>
+<path d="M221 361h80" stroke="#123bff" stroke-width="3" stroke-linecap="round"/>
+<path d="M28 382h744" stroke="#111"/>
+<text x="28" y="414" class="label">A possible continuation</text>
+<text x="28" y="449" class="phrase">… and will clear tomorrow.</text>
+<path d="M28 456h260" stroke="#ed241b" stroke-width="3" stroke-linecap="round"/>
+<text x="28" y="484" class="note">The record gives no clearing date.</text>
+</svg>

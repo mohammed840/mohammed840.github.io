@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 50 920 280" role="img" aria-labelledby="title desc">
+<title id="title">How the reviewer’s choice trains the model</title>
+<desc id="desc">Three actions pass through Qwen and its scoring head. The reviewer chooses asking for the second reference. The loss uses that action’s predicted probability. A red return arrow marks the scoring head and LoRA adapters as the weights to update.</desc>
+<style>
+text { font-family:"Computer Modern Serif","Latin Modern Roman","Times New Roman",serif; fill:#111; font-size:21px }
+.note { font-size:17px; font-style:italic }
+.blue { fill:#123bff } .red { fill:#db2819 }
+rect,path { fill:none; stroke:#161616; stroke-width:1.6 }
+</style>
+<defs><marker id="forward" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,4 0,8" fill="#161616"/></marker><marker id="back" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,4 0,8" fill="#db2819"/></marker></defs>
+<text x="13" y="76" class="note blue">Reviewer’s choice</text>
+<g text-anchor="middle">
+<rect x="12" y="85" width="245" height="44" rx="8" style="stroke:#123bff;stroke-width:2.5"/><text x="134" y="113" class="blue">Ask for second reference</text>
+<rect x="12" y="143" width="245" height="44" rx="8"/><text x="134" y="172">Confirm duplicate</text>
+<rect x="12" y="201" width="245" height="44" rx="8"/><text x="134" y="229">Look up transfer</text>
+<path d="M257 107H276V223H257 M257 165H309" marker-end="url(#forward)"/>
+<rect x="315" y="122" width="175" height="86" rx="9"/><text x="402" y="157">Qwen backbone</text><text x="402" y="184" class="note">with LoRA adapters</text>
+<path d="M490 165H533" marker-end="url(#forward)"/>
+<rect x="539" y="122" width="148" height="86" rx="9"/><text x="613" y="157">Scoring head</text><text x="613" y="184" class="note">scores → softmax</text>
+<path d="M687 165H731" marker-end="url(#forward)"/>
+<rect x="737" y="122" width="173" height="86" rx="9"/><text x="823" y="157">Training loss</text><text x="823" y="184" class="note">−log p(chosen)</text>
+<path d="M402 218v12h211v-12"/>
+<path d="M823 209v42q0 18 -18 18H527q-18 0 -18 -18v-17" style="stroke:#db2819;stroke-width:2.8" marker-end="url(#back)"/>
+<text x="664" y="303" class="note red">Update the scoring head and LoRA adapters</text>
+</g></svg>

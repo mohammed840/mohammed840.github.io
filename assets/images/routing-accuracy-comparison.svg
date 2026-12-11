@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="title"><title id="title">Accuracy on two classification tasks</title><style>text{font-family:"Computer Modern Serif","Latin Modern Roman","Times New Roman",serif;fill:#151515;font-size:20px}.task{font-size:24px;font-style:italic}</style><text x="18" y="35" style="font-size:28px">Share of decisions matching the correct label</text>
+<text class="task" x="18" y="78">Banking77 · 77 possible intents</text>
+<text x="18" y="115">Mammoth-1</text><rect x="230" y="102" width="372.0" height="12" fill="#254ac5"/><text x="612.0" y="115">93.0%</text>
+<text x="18" y="151">Gemini 3.5 Flash Lite</text><rect x="230" y="138" width="326.8" height="12" fill="#656565"/><text x="566.8" y="151">81.7%</text>
+<text class="task" x="18" y="217">Prompt-injection detection · yes or no</text>
+<text x="18" y="254">Mammoth-1</text><rect x="230" y="241" width="337.2" height="12" fill="#254ac5"/><text x="577.2" y="254">84.3%</text>
+<text x="18" y="290">Gemini 3.5 Flash Lite</text><rect x="230" y="277" width="364.4" height="12" fill="#656565"/><text x="604.4" y="290">91.1%</text>
+</svg>
