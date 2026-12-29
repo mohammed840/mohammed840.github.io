@@ -1,0 +1,266 @@
+- title: "Young Man in a Hurry"
+  author: Gavin Newsom
+  finished: "July 2026"
+  rating: 8
+  thoughts: "I liked how openly Newsom wrote about struggling with dyslexia and watching his mother work three jobs. Her part of the story stayed with me. It made me think about how much of our ambition comes from watching our parents work."
+  cover: 1755658950l/221441046
+  color: '#803934'
+- title: "The Alchemy of Happiness"
+  author: Abu Hamid al-Ghazali
+  finished: "February 2024"
+  rating: 10
+  thoughts: "I really liked al-Ghazali’s analogy of the ship and the island. The passengers who wandered so far they couldn’t hear the captain calling them back reminded me how easily we get caught up chasing things and forget why we’re here."
+  cover: 1470048090l/27167514
+  color: '#31584b'
+- title: "Imam al-Ghazali"
+  author: Edoardo Albert
+  rating: 7
+  finished: "December 2024"
+  thoughts: "I really liked how, at the peak of his academic success, al-Ghazali began to question what drove him to pursue knowledge. Was he looking for the truth, or did he want recognition?"
+  cover: 1344717813l/13591891
+  color: '#76532f'
+- title: "The Faith and Practice of Al-Ghazali"
+  author: Abu Hamid al-Ghazali
+  rating: 8
+  finished: "January 2025"
+  thoughts: "What struck me was how easily learning can feed my ego. I can explain humility and still feel the need to prove I’m right. For me, the real test is how I react when someone points out I’m wrong."
+  cover: 1369869876l/682854
+  color: '#3e455b'
+- title: "How to Win Friends & Influence People"
+  rating: 9
+  author: Dale Carnegie
+  finished: "December 2024"
+  thoughts: "This book helped me admit when I’m wrong as soon as I realize it, without making excuses. I try to understand where the other person is coming from before I respond. What’s the point of winning an argument if they walk away feeling unheard?"
+  cover: 1442726934l/4865
+  color: '#a32e29'
+- title: "Build a Reasoning Model"
+  rating: 8
+  author: Sebastian Raschka
+  finished: "June 2026"
+  thoughts: "I liked seeing how RLVR and GRPO work together. A verifier checks each answer, and GRPO compares rewards across attempts at the same problem. What interested me about distillation was how a smaller model can learn from a stronger model’s worked solutions."
+  cover: 1766203155l/245544838
+  color: '#244f68'
+- title: "Reinforcement Learning from Human Feedback"
+  rating: 7
+  author: Nathan Lambert
+  finished: "July 2026"
+  thoughts: "With RLHF, people compare answers and a reward model learns which ones they prefer. With RLVR, a verifier checks the result. What got me was how easily reward hacking can creep in. A model might figure out it gets higher scores just by writing longer answers."
+  cover: 1766203162l/245544823
+  color: '#433955'
+- title: "The Life of Moses"
+  rating: 9
+  author: James Montgomery Boice
+  finished: "May 2021"
+  thoughts: |-
+    Of all the stories of the prophets, Moses’ story is my favorite. What stays with me is how much he trusted God and still doubted himself. Even when God told him He’d be with him, Moses wondered how he could possibly face Pharaoh and lead his people out of Egypt.
+
+    I think about how lost he must have felt at times. He made mistakes, faced setback after setback, and learned to lead by listening to his people and sharing the burden with others. He spent the rest of his life guiding them toward a land he’d never set foot in.
+  cover: 1548479269l/31242878
+  color: '#344838'
+- title: "Against the Odds"
+  rating: 10
+  author: James Dyson
+  finished: "March 2019"
+  thoughts: "Dyson got so frustrated with his vacuum losing suction that he built 5,127 prototypes. What stuck with me was how he treated each failure as a clue about what to try next. Even then, manufacturers turned him down before he found a market in Japan."
+  cover: 1356144428l/955045
+  color: '#24547b'
+- title: "12 Rules for Life"
+  rating: 9
+  author: Jordan B. Peterson
+  finished: "November 2021"
+  thoughts: "Three of Peterson’s rules really stuck with me. Choose friends who genuinely want to see you succeed and whose success you’re just as excited about. Give people room to take risks. And measure your progress against who you were yesterday."
+  cover: 1512705866l/30257963
+  color: '#98412f'
+- title: "The Thinking Machine"
+  rating: 6
+  author: Stephen Richard Witt
+  finished: "December 2025"
+  thoughts: "I understood Jensen Huang better after reading how he scrapped Nvidia’s original chip design to save the company when it was nearly broke. Years before the AI boom, he backed CUDA so researchers could run experiments on gaming GPUs. I’m still amazed he manages dozens of direct reports."
+  cover: 1741381542l/211399783
+  color: '#733541'
+- title: "A Brief History of Intelligence"
+  rating: 6
+  author: Max Solomon Bennett
+  finished: "January 2026"
+  thoughts: "I found it interesting that Bennett gets to reinforcement learning and mental simulation before he even gets to language. With LLMs, we’re kind of doing it backwards. We start with language, then use reinforcement learning to teach models to plan and try things out."
+  cover: 1678219676l/62050269
+  color: '#33597b'
+- title: "The World of Andrej Karpathy"
+  finished: "December 2025"
+  rating: 9
+  author: Jesse Shanks
+  thoughts: "I really like how Karpathy makes complex ideas sound so simple. I get why he puts so much emphasis on building practical systems. The moment I try to build something from scratch, I find out which parts I only thought I understood."
+  cover: 1749313080l/235853776
+  color: '#394c69'
+- title: "AI Engineering"
+  finished: "February 2025"
+  rating: 10
+  author: Chip Huyen
+  thoughts: "I got the most out of the chapters on datasets and evals. Chip explains how to tell when a model needs fine-tuning and when the problem is in the examples you gave it or the documents it retrieved."
+  cover: 1733340973l/216848047
+  color: '#386343'
+- title: "Hands-On Large Language Models"
+  finished: "December 2024"
+  rating: 7
+  author: Jay Alammar
+  thoughts: "Jay’s diagrams made it easy to follow how self-attention works as tokens move through a transformer’s layers. I got the most out of generating embeddings for semantic search and RAG, fine-tuning models for classification, and seeing how multimodal models match images to text."
+  cover: 1718922029l/210408850
+  color: '#433955'
+- title: "Build a Large Language Model (From Scratch)"
+  finished: "February 2025"
+  rating: 8
+  author: Sebastian Raschka
+  thoughts: "Pretraining really clicked for me when Raschka walked through the training and validation loops. I could finally see how cross-entropy loss, backpropagation, and gradient descent fit together. He also shows how to load pretrained GPT-2 weights into your own implementation."
+  cover: 1709068166l/209234015
+  color: '#526573'
+- title: "How Google Works"
+  finished: "May 2023"
+  rating: 9
+  author: Eric Schmidt
+  thoughts: "Larry Page and Sergey Brin wanted ads to be useful. When Larry pinned examples of bad ads in the kitchen, engineers outside the ads team spent the weekend testing a fix. That’s the kind of team I’d want to build. Hire people better than me and give them room to experiment."
+  cover: 1422538855l/23158207
+  color: '#386343'
+- title: "The Lean Startup"
+  finished: "August 2025"
+  rating: 9
+  author: Eric Ries
+  thoughts: "My biggest takeaway from Eric was validated learning. The Build–Measure–Learn loop made product-market fit feel less abstract to me. Build something small, see if people come back to use it, and let that guide what you build next."
+  cover: 1629999184l/10127019
+  color: '#176772'
+- title: "Outliers"
+  finished: "February 2022"
+  rating: 9
+  author: Malcolm Gladwell
+  thoughts: "Everyone talks about the 10,000 hours. I kept thinking about hour one. Bill Gates got to write code at 13, in 1968. How much practice had he already put in by the time another kid just as smart got near a computer?"
+  cover: 1344266315l/3228917
+  color: '#526573'
+- title: "Knowledge Graphs and LLMs in Action"
+  finished: "December 2025"
+  rating: 8
+  author: Alessandro Negro
+  thoughts: "I really liked how they walked through different ways to reduce hallucinations. The clearest example for me was the difference between finding relevant passages with traditional RAG and using GraphRAG to trace how two companies are connected through a shared supplier."
+  cover: 1746959897l/231657142
+  color: '#176772'
+- title: "Prompt Engineering for LLMs"
+  finished: "February 2025"
+  rating: 9
+  author: John Berryman
+  thoughts: "John explains context engineering really well. I found it easier to get the model to stick to a format by showing it two or three examples than by trying to describe exactly what I wanted in the prompt."
+  cover: 1705884822l/205756436
+  color: '#76532f'
+- title: "Designing Large Language Model Applications"
+  finished: "December 2025"
+  rating: 9
+  author: Suhas Pai
+  thoughts: "Suhas explains how LLMs work and how to build applications around them. He walks through when to use RAG to give a model access to your data, when to fine-tune it, and how to connect it to tools. I’d highly recommend this guide if you want to apply AI to real problems."
+  cover: 1721709178l/214984433
+  color: '#24547b'
+- title: "The Math of Life and Death"
+  finished: "November 2026"
+  rating: 7
+  author: Kit Yates
+  thoughts: "I liked how Kit uses medical tests, court cases, and news headlines to show how easy it is to misread a number. The example that stuck with me was how even a fairly accurate test can give more false positives than true positives when the condition is rare. It made me pay more attention to what a statistic is actually telling me."
+  cover: 1576421249l/52941755
+  color: '#98412f'
+- title: "Linear Algebra Done Right"
+  finished: "May 2022"
+  rating: 6
+  author: Sheldon Axler
+  thoughts: "Axler builds linear algebra around vector spaces and what linear maps do to them. I liked that he explains eigenvectors before introducing determinants. Thinking about which directions a transformation preserves made it easier to see why eigenvectors matter."
+  cover: 1347753433l/309768
+  color: '#733541'
+- title: "Linear Algebra and Its Applications"
+  rating: 9
+  author: Gilbert Strang
+  thoughts: "Strang shows how to use matrices and vectors to solve problems. I liked his least-squares example because it shows why fitting a line to noisy data is a projection problem. That made the connection to machine learning click for me. When you train a linear regression model, you choose the weights that minimize the sum of squared differences between the predictions and the actual values."
+  cover: 1348384442l/179699
+  color: '#803934'
+- title: "Elon Musk"
+  finished: "August 2024"
+  rating: 8
+  author: Walter Isaacson
+  thoughts: "Isaacson’s account of how Musk made decisions at SpaceX and Tesla changed how I handle pressure. When I have to make a hard call, I try to pin down what actually needs deciding, which assumptions I can test quickly, and what I can reasonably act on with the information I have."
+  cover: 1692288251l/122765395
+  color: '#a32e29'
+- title: "Training Doctors and Surgeons of the Future Holistic Artificial Intelligence"
+  rating: 8
+  author: Kuldeepuk Kohli
+  thoughts: "Most of my family works in medicine, and this book helped me talk with them about where AI could fit into their work. It gave us a concrete place to start, like using AI to create practice cases for trainees and having an experienced clinician review the cases before anyone uses them."
+  cover: 1725176815l/218339557
+  color: '#733541'
+  finished: "Dec 19, 2025"
+- title: "The Infinity Machine"
+  finished: "July 2026"
+  rating: 10
+  author: Sebastian Mallaby
+  thoughts: "I really liked how Demis Hassabis saw AlphaFold as one example of what AI could do for science. He wanted to see what it could do beyond medicine, in fields like physics. I also liked reading about how Google’s acquisition gave DeepMind the resources and time to work on problems that could take years to solve."
+  cover: 1759148143l/241434373
+  color: '#33597b'
+- title: "The Optimist"
+  finished: "January 2026"
+  rating: 8
+  author: Keach Hagey
+  thoughts: "I really enjoyed reading about Sam Altman’s path from Y Combinator to OpenAI. What stood out was how he got researchers, investors, and partners to back a long-term bet on AI. Seeing how he brought those people together made me think he’s one of the smartest tech CEOs I’ve read about."
+  cover: 1741152013l/223400731
+  color: '#244f68'
+- title: "Joe Rogan"
+  finished: "November 2022"
+  rating: 8
+  author: Alex Karadzin
+  thoughts: "I liked reading about the discipline Rogan brought to martial arts and stand-up. Both take years of practice, and he still lets his own curiosity lead the conversation on his podcast. That’s what I took from the book. Take the work seriously and stay yourself while you do it."
+  cover: 1637297899l/59652758
+  color: '#394c69'
+- title: "Are You Smart Enough to Work at Google?"
+  finished: "September 2022"
+  rating: 9
+  author: William Poundstone
+  thoughts: "This book helped me land my first job at IBM. Poundstone’s puzzles taught me to break unfamiliar questions into smaller pieces and explain my reasoning out loud, which gave me more confidence in the interview."
+  cover: 1344271594l/11786911
+  color: '#33597b'
+- title: "Building LLMs for Production"
+  rating: 7
+  author: Louis-François Bouchard
+  thoughts: "I’d recommend this to anyone getting into AI who wants to build LLM apps that companies can use at scale. It covers how to ground answers in company data, when to fine-tune, and how to test reliability before shipping."
+  cover: 1716319425l/213731760
+  color: '#433955'
+- title: "Pitch Anything"
+  finished: "September 2024"
+  rating: 10
+  author: Oren Klaff
+  thoughts: "I’d recommend this if you’re new to pitching investors or selling to clients. It made me think about how much you can learn from the first few client conversations. You can spot a niche, test whether the idea solves a real problem, and figure out when to pivot."
+  cover: 1347796457l/10321016
+  color: '#98412f'
+- title: "Trump"
+  finished: "August 2025"
+  rating: 10
+  author: Donald J. Trump
+  thoughts: "Whatever you think of Trump, his comeback is a remarkable story. I was struck by how he kept going after the Taj Mahal casino went bankrupt, and by his eventual return to the White House. It made me think about what can happen when you believe in something and keep fighting for it."
+  cover: 1388527964l/275237
+  color: '#252423'
+- title: "Reinforcement Learning (2nd edition)"
+  rating: 10
+  author: Merona herein
+  thoughts: "This is a really good book by Richard Sutton and Andrew Barto, two of the godfathers of reinforcement learning. The AlphaGo and Atari examples make the central idea click for me. You can see how an agent learns which moves are worth making even when the reward comes much later."
+  cover: 1682213256l/126517194
+  color: '#533562'
+- title: "Steve Jobs"
+  finished: "October 2025"
+  rating: 9
+  author: Walter Isaacson
+  thoughts: "I really liked how Walter Isaacson used his interviews with Jobs to tell the story from Apple’s garage days through the Macintosh and Jobs’s return to lead the company. What stuck with me was how Jobs made simplicity a product decision. He knew what mattered to the person using it and was willing to cut everything that got in the way. That’s a lesson I’d apply to research as much as to building a product."
+  cover: 1511288482l/11084145
+  color: '#353638'
+- title: "Atomic Habits"
+  finished: "October 2026"
+  rating: 10
+  author: James Clear
+  thoughts: "I really liked James Clear’s four rules for building a habit. Make it obvious, attractive, easy, and satisfying. The ‘make it easy’ rule made the most sense to me. Reading two pages before bed is small enough to do even on a busy day, and doing it every night is how it becomes part of your routine."
+  cover: 1655988385l/40121378
+  color: '#76532f'
+- title: "Rich Dad Poor Dad"
+  finished: "July 2025"
+  rating: 9
+  author: Robert T. Kiyosaki
+  thoughts: "This book really teaches you to pay attention to where your money goes and which things you own bring money in. I started putting that into practice by tracking what I earn and spend each month and setting some money aside as soon as I get paid."
+  cover: 1757619021l/69571
+  color: '#533562'

@@ -1,4 +1,21 @@
 (function () {
+  const books = document.querySelector('.books');
+  if (!books) return;
+  const notes = document.querySelector('.book-notes');
+  const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+  books.addEventListener('click', event => {
+    const book = event.target.closest('.book');
+    if (!book) return;
+    const review = notes.children[Array.from(books.children).indexOf(book)];
+    review.focus({ preventScroll: true });
+    review.scrollIntoView({ block: 'start', behavior });
+  });
+  document.querySelectorAll('.shelf-controls button').forEach((button, index) => {
+    button.onclick = () => books.scrollBy({ left: (index ? 1 : -1) * books.clientWidth * .85, behavior });
+  });
+})();
+
+(function () {
   const signal = document.querySelector('.signal-rule');
   if (!signal) return;
 

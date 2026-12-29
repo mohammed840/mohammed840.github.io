@@ -9,7 +9,7 @@ permalink: /about/
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Mohammed Alshehri — founder and researcher building training data for knowledge work to accelerate frontier model development." />
     <title>Mohammed Alshehri</title>
-    <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
   </head>
   <body>
     <main class="profile-shell">
@@ -85,6 +85,39 @@ permalink: /about/
             </div>
           </div>
         </details>
+
+        <details>
+          <summary>Reading</summary>
+          <div class="bookshelf" markdown="0">
+            <div class="books">
+              {% for book in site.data.reading %}
+              <button type="button" class="book" title="{{ book.title | escape }}" style="--cloth: {{ book.color }}">
+                <span>{{ book.title | escape }}</span>
+                <img loading="lazy" draggable="false" alt="" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/{{ book.cover }}._SY475_.jpg" />
+              </button>
+              {% endfor %}
+            </div>
+            <div class="shelf-controls">
+              <button type="button" aria-label="Previous books">←</button>
+              <button type="button" aria-label="Next books">→</button>
+            </div>
+            <div class="book-notes">
+              {% for book in site.data.reading %}
+              <article tabindex="-1">
+                <img loading="lazy" alt="" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/{{ book.cover }}._SY475_.jpg" />
+                <div>
+                  <h3>{{ book.title | escape }}</h3>
+                  <div class="book-meta">
+                    <span>{{ book.author | escape }}</span>
+                    Read: {{ book.finished | default: "—" }} · Rating: {{ book.rating | default: "—" }}/10
+                  </div>
+                  <p>{{ book.thoughts | default: "Notes coming soon." | escape | newline_to_br }}</p>
+                </div>
+              </article>
+              {% endfor %}
+            </div>
+          </div>
+        </details>
       </section>
 
       <div class="signal-rule" aria-label="Upward reward signal">
@@ -117,6 +150,6 @@ permalink: /about/
         <button class="chess-new" type="button">New game</button>
       </div>
     </section>
-    <script src="{{ '/assets/js/profile.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/profile.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </body>
 </html>
